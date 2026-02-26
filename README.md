@@ -247,11 +247,6 @@ many systems. Our custom NumPy vector store uses brute-force cosine
 similarity — at our scale (<1,000 vectors per paper), queries run in
 under 5ms. Zero compilation, zero external dependencies, works everywhere.
 
-### Why phased memory management?
-Running CLIP + sentence-transformers + LLaVA simultaneously requires
-10+ GB RAM. By loading models in phases and unloading between steps,
-peak RAM drops to ~5.5 GB — runnable on a MacBook with 8 GB.
-
 ---
 
 ## Performance
